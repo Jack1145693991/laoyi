@@ -7,3 +7,4 @@ docs/shots/
 .DS_Store
 Thumbs.db
 *.zip
+.workbuddy/
