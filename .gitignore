@@ -1,0 +1,9 @@
+node_modules/
+shots/
+docs/shots/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.zip

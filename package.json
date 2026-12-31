@@ -1,0 +1,25 @@
+{
+  "name": "laoyi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "万象时册 laoyi — 本地优先的个人与家庭数字衣橱、图层试穿、穿搭日历与可配置 AI 生图入口",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:e2e": "node scripts/e2e-check.mjs",
+    "check": "node --check js/app.js && node --check js/art.js && node --check js/recommend.js && node --check js/seed.js",
+    "shots": "node scripts/make-docs-shots.mjs"
+  },
+  "keywords": [
+    "digital-wardrobe",
+    "virtual-try-on",
+    "outfit-planner",
+    "pwa",
+    "local-first"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}

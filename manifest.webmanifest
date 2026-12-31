@@ -1,0 +1,16 @@
+{
+  "name": "万象时册 laoyi",
+  "short_name": "万象时册",
+  "description": "本地优先的个人与家庭数字衣橱：多模特图层试穿、场景整套推荐、穿搭日历、拍照入库与 AI 试穿入口。",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5EFE7",
+  "theme_color": "#F5EFE7",
+  "icons": [
+    { "src": "./assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "./assets/icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
