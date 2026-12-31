@@ -21,10 +21,10 @@
 | 项目 | 星标 | 技术栈 | 许可 | 一句话定位 | 与本项目的关键差异 |
 | --- | ---: | --- | --- | --- | --- |
 | [tandpfun/wardrobe](https://github.com/tandpfun/wardrobe) | 2.4k | JavaScript / Vite（本地 Node 脚本 + Web UI） | MIT | 用 gpt-image 把照片里的衣服「抽取」成干净单品图，再生成整身模特效果图 | 强依赖 OpenAI Key；重在 AI 成图流水线，没有多模特图层试穿、日历、洗护与社区；偏桌面工作流 |
-| [Anyesh/wardrowbe](https://github.com/Anyesh/wardrowbe) | 1.0k | Next.js + FastAPI + TypeScript / Python | 见仓库 | 自托管 AI 衣橱：拍照 → AI 自动标注 → 结合天气与场合给出每日搭配 | 需要自托管前后端与 AI 服务；推荐偏 AI 黑盒；没有图层试穿、调整模式、演示社区 |
+| [Anyesh/wardrowbe](https://github.com/Anyesh/wardrowbe) | 998 | Next.js + FastAPI + TypeScript / Python | MIT | 自托管 AI 衣橱：拍照 → AI 自动标注 → 结合天气与场合给出每日搭配 | 需要自托管前后端与 AI 服务；推荐偏 AI 黑盒；没有图层试穿、调整模式、演示社区 |
 | [Lazztech/Libre-Closet](https://github.com/Lazztech/Libre-Closet) | 468 | TypeScript / NestJS + SQLite/Postgres + PWA + Docker | AGPL-3.0 | 可一键 Docker 自托管的衣橱整理器：衣物目录、搭配构建、日程排期、天气预览、上传自动去背、离线 PWA | 最成熟的对标；但无多模特试穿舞台、无规则可解释点评、无 AI 试穿、无演示社区；AGPL 许可不适合直接并入 MIT 项目 |
 | [zebangeth/ai-closet](https://github.com/zebangeth/ai-closet) | 302 | TypeScript / React Native + Expo（iOS / Android） | MIT | AI 原生衣橱 App：自动去背与归类、自由画布拼搭、虚拟试穿（fal.ai + Kwai Kolors + OpenAI） | 原生 App，需自行配置 3 家 AI 服务；没有天气 / 场景规则推荐、日历、洗护、社区；Key 在客户端明文 |
-| [hwl931674931/wardrobe](https://github.com/hwl931674931/wardrobe) | 155 | 微信小程序 + 微信云开发（CloudBase） | 见仓库 | 透明底入库、天气穿搭推荐、衣橱诊断与旅行打包的私人 AI 衣橱小程序 | 绑定微信生态与云开发；推荐由大模型生成；无多模特试穿、搭配册、社区与可视化调 UI |
+| [hwl931674931/wardrobe](https://github.com/hwl931674931/wardrobe) | 159 | 微信小程序 + 微信云开发（CloudBase） | AGPL-3.0 | 透明底入库、天气穿搭推荐、衣橱诊断与旅行打包的私人 AI 衣橱小程序 | 绑定微信生态与云开发；推荐由大模型生成；无多模特试穿、搭配册、社区与可视化调 UI |
 | [MartianLee/two-person-wardrobe](https://github.com/MartianLee/two-person-wardrobe) | 1 | TypeScript / Cloudflare Workers + D1 + R2 | 见仓库 | 面向两个人的自托管 PWA 衣橱：数字衣橱、推荐、穿着日历，并带只读 MCP / API | 定位「两人共享」很接近，但依赖 Cloudflare 全家桶；无试穿舞台与社区 |
 | [hastalasophia/chers-closet](https://github.com/hastalasophia/chers-closet) | 5 | JavaScript | 见仓库 | 受《独领风骚》启发的插画风数字衣橱：浏览衣橱、AI 搭配、旅行打包 | 以插画浏览为主，缺入库抠图、日历、洗护、社区 |
 | [Edula23/Closet-Match](https://github.com/Edula23/Closet-Match) | 2 | TypeScript / React + Node + Gemini | 见仓库 | 全栈数字衣橱：手动或 AI 推荐组合 | 依赖后端与 Gemini；无试穿、日历、洗护 |
